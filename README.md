@@ -1,7 +1,7 @@
 # 🚀 Openworld Free IPv6 VPS 自动续期脚本
 
 基于 GitHub Actions 的 **Openworld Free IPv6 VPS** 全自动续期工具。采用 Playwright 自动化技术 + 智能 Discord OAuth 授权 + 多帧 GIF 动态验证码解析，实现无须人工干预的永久续期。
-
+ 
 ---
 
 ## 🌟 功能特性
